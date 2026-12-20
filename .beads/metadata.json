@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "duckdb",
+  "project_id": "b528b35a-8d86-4f8b-bc6d-3a542f8bed3d"
+}

@@ -1,0 +1,19 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# DuckDB: commit library.duckdb (and export/), never its write-ahead log
+*.duckdb.wal
+*.duckdb.tmp/
+tutorial.duckdb
+
+# Beads / Dolt files (added by bd init)
+.dolt/
+*.db
+.beads-credential-key
+.beads/proxieddb/
+*.gate.lock*
